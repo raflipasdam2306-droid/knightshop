@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" role="img" aria-label="Foto produk tidak tersedia">
+  <rect width="900" height="700" fill="#edf1f8"/>
+  <rect x="290" y="170" width="320" height="260" rx="24" fill="#fff" stroke="#c7d0e0" stroke-width="12"/>
+  <circle cx="390" cy="260" r="30" fill="#c7d0e0"/>
+  <path d="m310 400 100-95 65 60 48-45 67 80Z" fill="#d7deeb"/>
+  <text x="450" y="510" fill="#667085" font-family="Arial,sans-serif" font-size="32" text-anchor="middle">Foto produk tidak tersedia</text>
+</svg>
